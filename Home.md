@@ -38,6 +38,7 @@ modulescript:runcmd("fire me 5")
 activated = true
 elseif activated == true then
 modulescript:runcmd("unfire")
+activated = false
 end
 end)
 
