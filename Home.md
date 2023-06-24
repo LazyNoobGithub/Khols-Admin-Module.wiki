@@ -24,30 +24,30 @@ game.Players.LocalPlayer.Backpack:FindFirstChild("Smoke"):Destroy()
 end
 
 local activated = false
-local modulescript = loadstring(game:HttpGet("https://raw.githubusercontent.com/LazyNoobGithub/Khols-Admin-Module/main/modulescript"))()
+local kholsmodule = loadstring(game:HttpGet("https://raw.githubusercontent.com/LazyNoobGithub/Khols-Admin-Module/main/modulescript"))()
 local smoketool = Instance.new("Tool",game.Players.LocalPlayer.Backpack)
 smoketool.Name = "Smoke"
 smoketool.RequiresHandle = false
 
 smoketool.Equipped:Connect(function()
-modulescript:runcmd("smoke me")
+kholsmodule:runcmd("smoke me")
 end)
 
 smoketool.Activated:Connect(function()
 if activated == false then
-modulescript:runcmd("fire me 5")
+kholsmodule:runcmd("fire me 5")
 activated = true
 elseif activated == true then
-modulescript:runcmd("unfire")
+kholsmodule:runcmd("unfire")
 activated = false
 end
 end)
 
 smoketool.Unequipped:Connect(function()
-modulescript:runcmd("unsmoke me")
+kholsmodule:runcmd("unsmoke me")
 end)
 
-modulescript:runcmd("unsmoke")
+kholsmodule:runcmd("unsmoke")
 ```
 
 Keep in mind this is in beta and the first version WILL BE OBFUSTUCATED.
