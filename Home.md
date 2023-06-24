@@ -1,6 +1,8 @@
 Welcome to the khols admin module script documentation.
 YOU WILL NEED VIP FOR THIS TO WORK!!!
 
+Inject using the help command!
+
 Run Command:
 ```lua
 <function> kholsmodule:runcmd({command})
@@ -9,6 +11,11 @@ Run Command:
 Avatar [presets]:
 ```lua
 <function> kholsmodule:avatar({normal,sky,grass,tix,antlers})
+```
+
+Cape [presets]:
+```lua
+<function> kholsmodule:cape({normal,bypassinian,vetrex})
 ```
 
 Inject:
