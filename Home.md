@@ -1,4 +1,5 @@
 Welcome to the khols admin module script documentation.
+YOU WILL NEED VIP FOR THIS TO WORK!!!
 
 Run Command:
 ```lua
